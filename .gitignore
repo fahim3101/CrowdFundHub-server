@@ -8,3 +8,5 @@ npm-debug.log*
 serviceAccount*.json
 *service-account*.json
 firebase-adminsdk*.json
+
+graphify-out/
